@@ -9,7 +9,7 @@ import scienceplots
 plt.style.use(['science', 'notebook'])
 from itertools import combinations
 
-n_particles = 5000
+n_particles = 2000
 radius = 0.0015
 r = np.random.random((2,n_particles))
 
